@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="./content/css/output.css" rel="stylesheet" />
+  <link rel="stylesheet" href="content/css/index.css" />
+  <title>ToDO list</title>
+</head>
+
+<body class="flex justify-center items-center h-screen w-screen bg-blue-200">
+  <div class="flex flex-col sm:justify-around justify-start items-center w-full sm:w-[440px] h-full sm:h-96 max-sm:gap-12 py-4 px-7 bg-white shadow-2xl sm:rounded-2xl">
+    <h1 class="text-blue-600 text-3xl font-bold max-sm:mt-5">Task Manager</h1>
+    <div class="w-full flex justify-between gap-4">
+      <input type="text" class="w-2/3 px-2 border-2 rounded-lg border-blue-600 focus:border-blue-700 focus:scale-105 duration-200 outline-0" placeholder="What needs to be done?">
+      <div class="submit-btn max-sm:w-1/3 cursor-pointer text-center max-sm:text-sm text-white py-2 px-4 rounded-lg shadow-lg bg-blue-600 hover:scale-105 active:scale-100 duration-200">Add Task</div>
+    </div>
+    <div class="container h-[220px] w-full overflow-y-auto"></div>
+  </div>
+  <script src="content/js/app.js"></script>
+</body>
+
+</html>
